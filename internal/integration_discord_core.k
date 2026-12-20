@@ -1,4 +1,4 @@
-namespace core;
+namespace integration_discord_core;
 import std;
 
 fn is_snowflake(s: const u8[:]) -> bool {

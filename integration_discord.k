@@ -1,6 +1,6 @@
 namespace integration_discord;
 import std;
-import .internal.core;
+import .internal.integration_discord_core;
 
 struct DiscordPost {
     ok:               bool = false,
@@ -23,7 +23,7 @@ fn post_channel(
     bucket_remaining: i64,
     reset_after_ms:   i64,
 ) -> DiscordPost {
-    if !core::is_snowflake(channel_id) {
+    if !integration_discord_core::is_snowflake(channel_id) {
         return DiscordPost { ok: false, rc: 1, .. };
     }
     if content_len <= 0 || content_len > 2000 {
