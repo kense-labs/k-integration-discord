@@ -17,5 +17,12 @@ fn main() {
     // 03: last bucket token succeeds leaving 0
     let r2 = integration_discord::post_channel("123456", 1, 1, 500);
     assert(r2.ok && r2.remaining_bucket == 0);
+    // diagnostic coverage
+    assert(integration_discord::discord_diagnostic(0) == "ok");
+    assert(integration_discord::discord_diagnostic(1) == "invalid_snowflake_channel_id");
+    assert(integration_discord::discord_diagnostic(2) == "content_length_out_of_bounds");
+    assert(integration_discord::discord_diagnostic(3) == "discord_bucket_rate_limited");
+    assert(integration_discord::discord_diagnostic(99) == "unknown_discord_error");
+    assert(integration_discord::discord_diagnostic(-1) == "unknown_discord_error");
     print("E2E OK");
 }
