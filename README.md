@@ -1,6 +1,6 @@
 # k-integration-discord
 
-K0588 · 频道消息接口 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0588 · 频道消息接口 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 Discord 频道消息接口与桶限流器：校验 Snowflake 数字频道 ID、2000 字符正文上限与限流桶重置等待。
 
@@ -11,7 +11,7 @@ Discord 频道消息接口与桶限流器：校验 Snowflake 数字频道 ID、2
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import integration_discord;`：
 
 ```sh
-k add kense-labs/k-integration-discord --version "^0.1.0"
+k add kense-labs/k-integration-discord --version "^0.1.1"
 k lock
 k audit
 ```
