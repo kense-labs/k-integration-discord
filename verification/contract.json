@@ -1,0 +1,8 @@
+{
+  "scope": "Discord 频道消息接口与桶限流器：校验 Snowflake 数字频道 ID、2000 字符正文上限与限流桶重置等待。",
+  "domain": "Snowflake ID、正文长度 0..2001、桶剩余配额与 429 重置时间组合。",
+  "mutant": [
+    "content_len <= 0 || content_len > 2000",
+    "content_len <= 0 || content_len > 2001"
+  ]
+}
