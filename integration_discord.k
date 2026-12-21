@@ -9,7 +9,7 @@ struct DiscordPost {
     retry_after_ms:   i64  = 0,
 }
 
-fn discord_diagnostic(rc: i64) -> const u8[:] {
+inline fn discord_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_snowflake_channel_id"; }
     if rc == 2 { return "content_length_out_of_bounds"; }
@@ -17,7 +17,7 @@ fn discord_diagnostic(rc: i64) -> const u8[:] {
     return "unknown_discord_error";
 }
 
-fn post_channel(
+inline fn post_channel(
     channel_id:       const u8[:],
     content_len:      i64,
     bucket_remaining: i64,
